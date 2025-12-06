@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "NolJudi - Anti Judi Online",
+  "version": "1.0.0",
+  "description": "Blokir situs judi online secara otomatis demi internet sehat.",
+  "permissions": [
+    "declarativeNetRequest",
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "service-worker-loader.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": {
+      "16": "public/icon16.png",
+      "48": "public/icon48.png",
+      "128": "public/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "public/icon16.png",
+    "48": "public/icon48.png",
+    "128": "public/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "resources": [
+        "blocked.html"
+      ],
+      "use_dynamic_url": false
+    }
+  ]
+}

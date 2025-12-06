@@ -1,0 +1,23 @@
+{
+  "../../../@crx/manifest": {
+    "file": "assets/crx-manifest.js-DcCjLEYi.js",
+    "name": "crx-manifest.js",
+    "src": "../../../@crx/manifest",
+    "isEntry": true
+  },
+  "index.html": {
+    "file": "assets/index.html-Dt9Stl7o.js",
+    "name": "index.html",
+    "src": "index.html",
+    "isEntry": true,
+    "css": [
+      "assets/index-Cygqjrxx.css"
+    ]
+  },
+  "src/background.js": {
+    "file": "assets/background.js-DUxEe33K.js",
+    "name": "background.js",
+    "src": "src/background.js",
+    "isEntry": true
+  }
+}

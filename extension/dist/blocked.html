@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Situs Diblokir - NolJudi</title>
+    <style>
+        body {
+            background-color: #0f172a;
+            color: white;
+            font-family: system-ui, -apple-system, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 600px;
+            padding: 2rem;
+            background: #1e293b;
+            border-radius: 1rem;
+            border: 1px solid #ef4444;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        h1 {
+            color: #ef4444;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            color: #94a3b8;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background-color: #22c55e;
+            color: white;
+            text-decoration: none;
+            border-radius: 0.5rem;
+            font-weight: bold;
+            transition: background-color 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #16a34a;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>AKSES DITOLAK</h1>
+        <p>
+            Situs ini telah diblokir oleh <strong>NolJudi</strong> karena terindikasi mengandung konten perjudian online
+            yang melanggar hukum di Indonesia.
+        </p>
+        <p>
+            Judi online dapat menyebabkan kecanduan, masalah finansial, dan gangguan kesehatan mental.
+        </p>
+        <a href="https://aduankonten.id" class="btn">Laporkan Kesalahan</a>
+    </div>
+    <script>
+        // Optional: Log attempt or show specific domain info
+        const params = new URLSearchParams(window.location.search);
+        const domain = params.get('domain');
+        if (domain) {
+            console.log('Blocked access to:', domain);
+        }
+    </script>
+</body>
+
+</html>

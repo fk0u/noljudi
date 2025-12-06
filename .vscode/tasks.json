@@ -1,0 +1,130 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "serve-backend",
+			"type": "shell",
+			"command": "cd backend; php artisan serve --host=127.0.0.1 --port=8000",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "dev-frontend",
+			"type": "shell",
+			"command": "cd frontend; npm run dev -- --host --port 5173",
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "build-extension",
+			"type": "shell",
+			"command": "cd extension; npm run build",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "build-extension-debug",
+			"type": "shell",
+			"command": "cd extension; npm run build -- --debug",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "build-extension-log",
+			"type": "shell",
+			"command": "cd extension; npm run build -- --debug *> build.log",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "generate-extension-icons",
+			"type": "shell",
+			"command": "cd extension; $b64='iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/5+hHgAFgwJ/lGk0oQAAAABJRU5ErkJggg=='; [IO.File]::WriteAllBytes('public/icon16.png',[Convert]::FromBase64String($b64)); [IO.File]::WriteAllBytes('public/icon48.png',[Convert]::FromBase64String($b64)); [IO.File]::WriteAllBytes('public/icon128.png',[Convert]::FromBase64String($b64))",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "generate-extension-icons",
+			"type": "shell",
+			"command": "cd extension; if (-not (Test-Path public)) { New-Item -ItemType Directory -Path public | Out-Null }; $b64='iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/5+hHgAFgwJ/lGk0oQAAAABJRU5ErkJggg=='; [IO.File]::WriteAllBytes('public/icon16.png',[Convert]::FromBase64String($b64)); [IO.File]::WriteAllBytes('public/icon48.png',[Convert]::FromBase64String($b64)); [IO.File]::WriteAllBytes('public/icon128.png',[Convert]::FromBase64String($b64))",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "generate-extension-icons",
+			"type": "shell",
+			"command": "cd extension; if (-not (Test-Path public)) { mkdir public | Out-Null }; $b64='iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/5+hHgAFgwJ/lGk0oQAAAABJRU5ErkJggg=='; [IO.File]::WriteAllBytes((Join-Path public 'icon16.png'),[Convert]::FromBase64String($b64)); [IO.File]::WriteAllBytes((Join-Path public 'icon48.png'),[Convert]::FromBase64String($b64)); [IO.File]::WriteAllBytes((Join-Path public 'icon128.png'),[Convert]::FromBase64String($b64))",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "generate-extension-icons-2",
+			"type": "shell",
+			"command": "cd extension; if (-not (Test-Path public)) { New-Item -ItemType Directory -Path public | Out-Null }; $b64='iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/5+hHgAFgwJ/lGk0oQAAAABJRU5ErkJggg=='; [IO.File]::WriteAllBytes((Join-Path public 'icon16.png'),[Convert]::FromBase64String($b64)); [IO.File]::WriteAllBytes((Join-Path public 'icon48.png'),[Convert]::FromBase64String($b64)); [IO.File]::WriteAllBytes((Join-Path public 'icon128.png'),[Convert]::FromBase64String($b64))",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "generate-extension-icons-3",
+			"type": "shell",
+			"command": "cd extension; $root=Get-Location; $dest16=Join-Path $root 'public/icon16.png'; $dest48=Join-Path $root 'public/icon48.png'; $dest128=Join-Path $root 'public/icon128.png'; $b64='iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/5+hHgAFgwJ/lGk0oQAAAABJRU5ErkJggg=='; [IO.File]::WriteAllBytes($dest16,[Convert]::FromBase64String($b64)); [IO.File]::WriteAllBytes($dest48,[Convert]::FromBase64String($b64)); [IO.File]::WriteAllBytes($dest128,[Convert]::FromBase64String($b64))",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "build-extension",
+			"type": "shell",
+			"command": "cd extension; npm run build",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "tail-log-once",
+			"type": "shell",
+			"command": "cd backend; php artisan tail --lines=60",
+			"isBackground": false
+		},
+		{
+			"label": "dev-frontend-once",
+			"type": "shell",
+			"command": "cd frontend; npm run dev -- --host --port 5173",
+			"isBackground": false
+		},
+		{
+			"label": "build-extension",
+			"type": "shell",
+			"command": "cd extension; npm run build",
+			"isBackground": false
+		},
+		{
+			"label": "build-extension",
+			"type": "shell",
+			"command": "cd extension; npm run build",
+			"isBackground": false
+		},
+		{
+			"label": "build-extension",
+			"type": "shell",
+			"command": "cd extension; npm run build",
+			"isBackground": false
+		},
+		{
+			"label": "build-extension",
+			"type": "shell",
+			"command": "cd extension; npm run build",
+			"isBackground": false
+		},
+		{
+			"label": "build-extension",
+			"type": "shell",
+			"command": "cd extension; npm run build",
+			"isBackground": false
+		},
+		{
+			"label": "build-extension",
+			"type": "shell",
+			"command": "cd extension; npm run build",
+			"isBackground": false
+		}
+	]
+}
