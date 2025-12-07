@@ -1,0 +1,52 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.orig
+.vscode/
+.idea/
+
+# Env / secrets
+.env
+.env.*
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+extension/.env
+extension/.env.*
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+extension/node_modules/
+frontend/.npmrc
+extension/.npmrc
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vite
+frontend/dist/
+extension/dist/
+
+# PHP / Laravel
+backend/vendor/
+backend/storage/*.key
+backend/storage/logs/
+backend/storage/framework/cache/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/debugbar/
+
+# Builds / artifacts
+dist/
+build/
+*.log
+*.cache
+
+# Misc
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
